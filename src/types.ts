@@ -26,4 +26,5 @@ export interface AcademyPhoto {
   category: Exclude<GalleryCategory, 'All'>;
   caption: string;
   aspect: 'landscape' | 'portrait' | 'square';
+  isUserUploaded?: boolean;
 }
