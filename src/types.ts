@@ -1,0 +1,29 @@
+export interface NavItem {
+  label: string;
+  href: string;
+}
+
+export interface FeatureItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  iconName: 'UserCheck' | 'FileText' | 'Search';
+  highlights: string[];
+}
+
+export type GalleryCategory =
+  | 'All'
+  | 'Academy & Pitch'
+  | 'Squads & Tournaments'
+  | 'Scouting & Players'
+  | 'Leadership';
+
+export interface AcademyPhoto {
+  id: string;
+  src: string;
+  title: string;
+  category: Exclude<GalleryCategory, 'All'>;
+  caption: string;
+  aspect: 'landscape' | 'portrait' | 'square';
+}
