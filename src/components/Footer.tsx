@@ -1,4 +1,4 @@
-import { Shield, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,9 +10,11 @@ export function Footer() {
           {/* Brand Col */}
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-500 text-neutral-950">
-                <Shield className="h-5 w-5 stroke-[2.2]" />
-              </div>
+              <img
+                src="/images/tm-logo.jpg"
+                alt="TM Football Academy Official Logo"
+                className="h-10 w-10 rounded-xl object-cover ring-1 ring-emerald-500/30"
+              />
               <div className="flex flex-col">
                 <span className="text-base font-bold text-white tracking-tight">
                   TM FOOTBALL
@@ -94,6 +96,11 @@ export function Footer() {
               <li>
                 <a href="#gallery" className="hover:text-emerald-400 transition-colors">
                   Academy Gallery
+                </a>
+              </li>
+              <li>
+                <a href="#videos" className="hover:text-emerald-400 transition-colors">
+                  Match Videos
                 </a>
               </li>
             </ul>

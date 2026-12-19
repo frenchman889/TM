@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Shield, Menu, X, ArrowRight } from 'lucide-react';
+import { Menu, X, ArrowRight } from 'lucide-react';
 import type { NavItem } from '../types';
 
 interface NavbarProps {
@@ -10,6 +10,7 @@ const navItems: NavItem[] = [
   { label: 'Players', href: '#players' },
   { label: 'Scouts', href: '#scouts' },
   { label: 'Gallery', href: '#gallery' },
+  { label: 'Videos', href: '#videos' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -26,9 +27,11 @@ export function Navbar({ onActionClick }: NavbarProps) {
           href="#"
           className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg p-1"
         >
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-700 text-neutral-950 shadow-md shadow-emerald-950/40 transition-transform duration-200 group-hover:scale-105">
-            <Shield className="h-6 w-6 stroke-[2.2] text-neutral-950" />
-          </div>
+          <img
+            src="/images/tm-logo.jpg"
+            alt="TM Football Academy Official Logo"
+            className="h-11 w-11 rounded-xl object-cover shadow-md shadow-emerald-950/40 ring-1 ring-emerald-500/30 transition-transform duration-200 group-hover:scale-105"
+          />
           <div className="flex flex-col">
             <span className="text-lg font-bold tracking-tight text-white group-hover:text-emerald-400 transition-colors">
               TM FOOTBALL
@@ -53,16 +56,8 @@ export function Navbar({ onActionClick }: NavbarProps) {
           ))}
         </nav>
 
-        {/* Desktop Action Buttons */}
+        {/* Desktop Action Button */}
         <div className="hidden md:flex items-center gap-4">
-          <button
-            id="nav-login-btn"
-            type="button"
-            onClick={() => onActionClick('Login')}
-            className="rounded-lg px-4 py-2 text-sm font-semibold text-neutral-300 transition-colors hover:bg-neutral-800 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
-          >
-            Login
-          </button>
           <button
             id="nav-join-btn"
             type="button"
@@ -105,17 +100,6 @@ export function Navbar({ onActionClick }: NavbarProps) {
               </a>
             ))}
             <div className="mt-4 flex flex-col gap-2 pt-3 border-t border-neutral-800">
-              <button
-                id="mobile-login-btn"
-                type="button"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onActionClick('Login');
-                }}
-                className="w-full rounded-lg border border-neutral-700 bg-neutral-900 px-4 py-2.5 text-center text-sm font-semibold text-neutral-200 hover:bg-neutral-800"
-              >
-                Login
-              </button>
               <button
                 id="mobile-join-btn"
                 type="button"

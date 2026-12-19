@@ -28,3 +28,13 @@ export interface AcademyPhoto {
   aspect: 'landscape' | 'portrait' | 'square';
   isUserUploaded?: boolean;
 }
+
+export interface MatchVideo {
+  id: string;
+  youtubeId: string;
+  url: string;
+  title: string;
+  matchTag: string;
+  channel: string;
+  description: string;
+}

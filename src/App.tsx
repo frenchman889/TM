@@ -3,6 +3,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Features } from './components/Features';
 import { GallerySection } from './components/GallerySection';
+import { VideoHighlightsSection } from './components/VideoHighlightsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { X, CheckCircle, ArrowRight } from 'lucide-react';
@@ -39,15 +40,6 @@ export default function App() {
           actionText: 'Understood',
         });
         break;
-      case 'Login':
-        setActiveModal({
-          isOpen: true,
-          title: 'Member Login',
-          description:
-            'Access your player dashboard, scouting evaluations, or club recruitment portal.',
-          actionText: 'Close',
-        });
-        break;
       default:
         setActiveModal({
           isOpen: true,
@@ -81,11 +73,14 @@ export default function App() {
         {/* 4. Academy Photo Gallery Section */}
         <GallerySection />
 
-        {/* 5. Locations & Contact Section */}
+        {/* 5. Match Footage & Scouting Videos Section */}
+        <VideoHighlightsSection />
+
+        {/* 6. Locations & Contact Section */}
         <ContactSection />
       </main>
 
-      {/* 6. Footer */}
+      {/* 7. Footer */}
       <Footer />
 
       {/* Interactive Modal for user actions without external dependencies */}

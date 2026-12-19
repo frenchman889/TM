@@ -17,6 +17,15 @@ export function Hero({ onExplorePlayers, onJoin }: HeroProps) {
       </div>
 
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+        {/* Official Academy Crest */}
+        <div className="mb-6 flex justify-center">
+          <img
+            src="/images/tm-logo.jpg"
+            alt="TM Football Academy Official Logo"
+            className="h-20 w-20 sm:h-24 sm:w-24 rounded-2xl object-cover shadow-2xl shadow-emerald-950/60 ring-1 ring-emerald-500/40"
+          />
+        </div>
+
         {/* Platform Purpose Tag */}
         <div
           id="hero-tag"
